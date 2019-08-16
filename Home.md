@@ -1,14 +1,4 @@
 Welcome to the foxauto_util wiki!
-    _         _          _____         _      ___   ____
-   / \  _   _| |_ ___   |_   _|__  ___| |_   / _ \ |___ \
-  / _ \| | | | __/ _ \    | |/ _ \/ __| __| | | | |  __) |
- / ___ \ |_| | || (_) |   | |  __/\__ \ |_  | |_| | / __/
-/_/   \_\__,_|\__\___/    |_|\___||___/\__|  \___(_)_____|
-
-
-Auto test conf. file is autotest_template.cfg
-Add more test command list file: autotest_cmdfile.txt
-Please "q" to quit auto test program.
 AUTOTEST/>help
 
     'q'      : Quit the Foxconn auto test
@@ -24,4 +14,135 @@ AUTOTEST/>help
     bcmshell : Enter to bcm shell mode
     help:
 
-AUTOTEST/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
